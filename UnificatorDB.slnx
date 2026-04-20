@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="UnificatorDB.Setup/UnificatorDB.Setup.vdproj" Type="Installer">
+    <Build />
+  </Project>
+  <Project Path="UnificatorDB/UnificatorDB.csproj" />
+</Solution>

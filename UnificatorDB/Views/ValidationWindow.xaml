@@ -1,0 +1,22 @@
+<Window x:Class="UnificatorDB.Views.ValidationWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Validacao da Unificacao" Height="600" Width="1100">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Comparacao do banco unificado com os bancos de origem"
+                   FontSize="18"
+                   FontWeight="Bold"/>
+
+        <DataGrid Name="gridValidacao"
+                  Grid.Row="1"
+                  Margin="0,10,0,0"
+                  AutoGenerateColumns="True"
+                  IsReadOnly="True"/>
+    </Grid>
+</Window>
